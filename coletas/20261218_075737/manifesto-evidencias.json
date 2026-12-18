@@ -1,0 +1,33 @@
+{
+  "timezone": "America/Sao_Paulo",
+  "generated_at": "2026-12-18T07:59:18-03:00",
+  "files": [
+    {
+      "sku": "WANA34100PTO1",
+      "group": "IN",
+      "name": "PDP",
+      "path": "Evidencias_PDP/IN/WANA34100PTO1_20261218_075829_PDP.png",
+      "captured_at": "2026-12-18T07:58:29-03:00",
+      "url": "https://site.fastshop.com.br/fritadeira-airfryer-philips-walita-serie-3000---na341-wana34100pto_prd-95893/p",
+      "sha256": "4e160f045086d16fcfafd737bffd11ce4327ebae350b0ce1d50b6d7b214d1ed0"
+    },
+    {
+      "sku": "WANA34100PTO1",
+      "group": "IN",
+      "name": "PDP 220V",
+      "path": "Evidencias_PDP/IN/WANA34100PTO1_220V_20261218_075851_PDP.png",
+      "captured_at": "2026-12-18T07:58:51-03:00",
+      "url": "https://site.fastshop.com.br/fritadeira-airfryer-philips-walita-serie-3000---na341-wana34100pto_prd-95897/p",
+      "sha256": "a21e420628cc594bf499a8b746ae18a71e18704a335ec8678116580479a44708"
+    },
+    {
+      "sku": "WANA34100PTO1",
+      "group": "IN",
+      "name": "PLP",
+      "path": "Evidencias_PLP/IN/WANA34100PTO1_20261218_075825_PLP.png",
+      "captured_at": "2026-12-18T07:58:25-03:00",
+      "url": "https://site.fastshop.com.br/s?q=sku.reference%3AWANA34100PTO1&fuzzy=0&operator=and&facets=fuzzy%2Coperator&sort=score_desc&page=0",
+      "sha256": "5487d5230e69c450a8dc63a9399967bcd502d8e1594f08b4b76f8f3b88bb765c"
+    }
+  ]
+}
